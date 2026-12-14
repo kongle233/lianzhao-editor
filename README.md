@@ -1,4 +1,4 @@
-# 连招编辑器（lianzhao-editor）
+# 连招编辑器--老牧师盾构的最佳搭档
 
 OPPO 游戏助手「游戏指令 / 连招」的图形化编辑器，并内嵌一个可选的 Xposed 模块。
 实测：OPPO OPD2413（Android 15 / ColorOS），游戏助手 10.23.25，KernelSU + LSPosed。
